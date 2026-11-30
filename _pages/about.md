@@ -44,6 +44,8 @@ I'm currently looking for postdoctoral researchers, PhD students, and visiting s
 
 ## News
 
+- 11/2026 I I gave [an invited talk](https://informatics.ed.ac.uk/ilcc/friday-27-november-2026-11am) at the ILCC Seminar, the University of Edinburgh.
+
 - 11/2026 Two papers have been accepted at EACL 2027 Main Conference.
 
 - 11/2026 Congrats to Sebastian Pohl on receiving a Nebius research grant for his phd project "Behavior informed RL reward shaping for mathematical reasoning"!
