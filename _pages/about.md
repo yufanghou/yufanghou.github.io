@@ -44,7 +44,7 @@ I'm currently looking for postdoctoral researchers, PhD students, and visiting s
 
 ## News
 
-- 11/2026 I I gave [an invited talk](https://informatics.ed.ac.uk/ilcc/friday-27-november-2026-11am) at the ILCC Seminar, School of Informatics, the University of Edinburgh.
+- 11/2026 I I gave [an invited talk](https://informatics.ed.ac.uk/ilcc/friday-27-november-2026-11am) (AI-Assisted Scientific Evaluation: Reasoning Through Conflicting Evidence and Misleading Claims) at the ILCC Seminar, School of Informatics, the University of Edinburgh.
 
 - 11/2026 Two papers have been accepted at EACL 2027 Main Conference.
 
