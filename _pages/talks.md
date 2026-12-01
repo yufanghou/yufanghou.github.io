@@ -12,6 +12,7 @@ author_profile: true
 {% include base_path %}
 
 ## 2026
+- AI-Assisted Scientific Evaluation: Reasoning Through Conflicting Evidence and Misleading Claims. Invited talk at [the ILCC Seminar](https://informatics.ed.ac.uk/ilcc/friday-27-november-2026-11am), School of Informatics, the University of Edinburgh, UK, November 27, 2026.
 - Symposium Panel: Our Main Priorities in Developing the Methodology of AI for Research. The Future of Science Symposium, Darmstadt, Germany, October 23, 2026. 
 - From Faster Science to Better Science: The Role of AI. Invited talk at the "The Future of Science: AI-First, Trustworthy, Human-Steered” symposium, Darmstadt, Germany, October 23, 2026. 
 - Conference Panel: AI for the scientific discovery process and the impacts of AI on this process. AI in Science Summit 2026 (AIS26), Dublin, Ireland, October 15, 2026. 
